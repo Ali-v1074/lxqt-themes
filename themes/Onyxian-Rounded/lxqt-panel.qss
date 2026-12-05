@@ -272,6 +272,7 @@ LXQtPanel[position="Left"] #QuickLaunch QToolButton,
 LXQtPanel[position="Right"] #QuickLaunch QToolButton {
     background: transparent;
     border: none;
+    border-radius: 16px;
     margin: 0;
     padding: 5px 0 4px 0;
 }
